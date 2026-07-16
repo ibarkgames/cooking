@@ -97,7 +97,7 @@ Master list of every recipe tried or added so far. Used by the weekly planning p
 - **Type:** Dinner · **Pace:** Weeknight (50 min)
 - **Protein:** Vegetarian (egg) · **Carb base:** None specified (serve with bread)
 - **Toddler note:** None needed — feta is fine, no milk used.
-- **Status:** untried
+- **Status:** good
 
 ## 14. Beef Stew with Mashed Potatoes
 - **Cookidoo:** https://cookidoo.be/recipes/recipe/nl-BE/r752045
@@ -111,35 +111,35 @@ Master list of every recipe tried or added so far. Used by the weekly planning p
 - **Type:** Lunch · **Pace:** Weeknight (30 min)
 - **Protein:** Fish (salmon) · **Carb base:** Rice
 - **Toddler note:** None needed — butter and Parmesan are fine, no milk used.
-- **Status:** untried
+- **Status:** good
 
 ## 16. Porcini and Pancetta Risotto
 - **Cookidoo:** https://cookidoo.be/recipes/recipe/nl-BE/r252875
 - **Type:** Lunch · **Pace:** Weeknight (30 min)
 - **Protein:** Pork (pancetta) · **Carb base:** Rice
 - **Toddler note:** None needed — butter and Parmesan are fine, no milk used.
-- **Status:** untried
+- **Status:** good
 
 ## 17. Chicken, Basil and Roasted Red Pepper Spaghetti
 - **Cookidoo:** https://cookidoo.be/recipes/recipe/nl-BE/r354473
 - **Type:** Lunch · **Pace:** Weeknight (35 min)
 - **Protein:** Chicken · **Carb base:** Pasta
 - **Toddler note:** Swap double cream → oat cream.
-- **Status:** untried
+- **Status:** good
 
 ## 18. Creamy Chicken and Sun-Dried Tomato Pasta
 - **Cookidoo:** https://cookidoo.be/recipes/recipe/nl-BE/r106916
 - **Type:** Lunch · **Pace:** Weeknight (30 min)
 - **Protein:** Chicken · **Carb base:** Pasta
 - **Toddler note:** Swap heavy cream → oat cream.
-- **Status:** untried
+- **Status:** good
 
 ## 19. Chicken, Chorizo and Chickpea Stew
 - **Cookidoo:** https://cookidoo.be/recipes/recipe/en/r77119
 - **Type:** Dinner · **Pace:** Weeknight (40 min)
 - **Protein:** Chicken · **Carb base:** None specified (serve with bread or rice)
 - **Toddler note:** None needed — no dairy. Keep chilli on the side for adults.
-- **Status:** untried
+- **Status:** good
 
 ## 20. Sticky Apple Pork Ribs
 - **Cookidoo:** https://cookidoo.be/recipes/recipe/nl-BE/r97068

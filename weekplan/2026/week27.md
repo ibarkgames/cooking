@@ -131,3 +131,12 @@ Family of 3 (toddler eats shared meals). Milk allergy → oat milk/oat cream swa
 ---
 
 *Generated from Cookidoo.be recipe data — week 27, 2026.*
+
+## ✅ Post-week ratings
+- Salmon and Fennel Risotto — **good**
+- Porcini and Pancetta Risotto — **good**
+- Chicken, Basil and Roasted Red Pepper Spaghetti — **good**
+- Creamy Chicken and Sun-Dried Tomato Pasta — **good**
+- Shakshuka — **good**
+- Chicken, Chorizo and Chickpea Stew — untried (skipped)
+- Sticky Apple Pork Ribs — untried (skipped)
