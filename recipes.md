@@ -148,6 +148,20 @@ Master list of every recipe tried or added so far. Used by the weekly planning p
 - **Toddler note:** None needed — no dairy. Hold back chilli flakes on his portion.
 - **Status:** untried
 
+## 21. Chicken and Avocado Arepas
+- **Cookidoo:** https://cookidoo.be/recipes/recipe/nl/r900853
+- **Type:** Dinner · **Pace:** Weeknight (1 h)
+- **Protein:** Chicken · **Carb base:** Corn (arepas)
+- **Toddler note:** None needed — no dairy at all.
+- **Status:** untried
+
+## 22. Lemon Chicken
+- **Cookidoo:** https://cookidoo.be/recipes/recipe/nl-BE/r102702
+- **Type:** Dinner · **Pace:** Weeknight (30 min)
+- **Protein:** Chicken · **Carb base:** None specified (serve with rice or potatoes)
+- **Toddler note:** None needed — no dairy at all.
+- **Status:** untried
+
 ---
 
-*Last updated: 2026-06-28 (week 27)*
+*Last updated: 2026-07-16 (week 28)*
