@@ -160,8 +160,29 @@ Master list of every recipe tried or added so far. Used by the weekly planning p
 - **Type:** Dinner · **Pace:** Weeknight (30 min)
 - **Protein:** Chicken · **Carb base:** None specified (serve with rice or potatoes)
 - **Toddler note:** None needed — no dairy at all.
+- **Status:** good
+
+## 23. Chicken Caesar Pasta Salad
+- **Cookidoo:** https://cookidoo.be/recipes/recipe/nl-BE/r238973
+- **Type:** Lunch · **Pace:** Weeknight (55 min)
+- **Protein:** Chicken + Pork (bacon) · **Carb base:** Pasta
+- **Toddler note:** None needed — no dairy constraint (Parmesan and mayo only).
+- **Status:** untried
+
+## 24. Gazpacho
+- **Cookidoo:** https://cookidoo.be/recipes/recipe/nl-BE/r75415
+- **Type:** Lunch · **Pace:** Weeknight (10 min active, 1h15 total with chilling)
+- **Protein:** Vegetarian · **Carb base:** None (serve with crusty bread)
+- **Toddler note:** None needed — no dairy at all.
+- **Status:** untried
+
+## 25. Niçoise Salad
+- **Cookidoo:** https://cookidoo.be/recipes/recipe/nl/r254126
+- **Type:** Lunch · **Pace:** Weeknight (1h15, mostly passive)
+- **Protein:** Fish (tuna) · **Carb base:** Potato (fingerling)
+- **Toddler note:** None needed — no dairy. Skip anchovies in dressing for his portion if preferred.
 - **Status:** untried
 
 ---
 
-*Last updated: 2026-07-16 (week 28)*
+*Last updated: 2026-07-29 (week 29)*

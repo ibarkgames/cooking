@@ -112,3 +112,10 @@ Family of 3 (toddler eats shared meals). Milk allergy → oat milk/oat cream swa
 ---
 
 *Generated from Cookidoo.be recipe data — week 28, 2026. Lighter summer week: 3 lunches + 2 dinners.*
+
+## ✅ Post-week ratings
+- Spaghetti alla Carbonara — known good (repeat)
+- Zucchini and Bacon Risotto — known good (repeat)
+- Chicken Cacciatore with Orzo — untried (skipped)
+- Chicken and Avocado Arepas — untried (skipped)
+- Lemon Chicken — **good**
